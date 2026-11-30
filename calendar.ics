@@ -71,11 +71,11 @@ DESCRIPTION:https://leekduck.com/events/minior-showers-geminids-2026/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:pogo-raid-day-december-2026@trx
-DTSTART:20261219T140000
-DTEND:20261219T170000
-SUMMARY:Raid Day
-DESCRIPTION:https://leekduck.com/events/raid-day-december-2026/
+UID:pogo-clone-special-raid-day-2026@trx
+DTSTART:20261219T000000
+DTEND:20261219T235900
+SUMMARY:Clone Special Raid Day
+DESCRIPTION:https://leekduck.com/events/clone-special-raid-day-2026/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
