@@ -5,15 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:TRX
 X-WR-CALDESC:Pokémon GO events and card releases
 BEGIN:VEVENT
-UID:pogo-pokemon-champions-celebration-event-2026@trx
-DTSTART:20261208T100000
-DTEND:20261214T200000
-SUMMARY:Pokémon Champions Celebration Event 2026
-DESCRIPTION:https://leekduck.com/events/pokemon-champions-celebration-even
- t-2026/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:pogo-minior-showers-geminids-2026@trx
 DTSTART:20261211T170000
 DTEND:20261216T235900
@@ -78,6 +69,14 @@ DESCRIPTION:https://leekduck.com/events/super-mega-raid-day-january-2027/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:pogo-winter-marathon-warming-up-2027@trx
+DTSTART:20270105T100000
+DTEND:20270111T200000
+SUMMARY:Winter Marathon: Warming Up
+DESCRIPTION:https://leekduck.com/events/winter-marathon-warming-up-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:pogo-pokemon-x-adidas-2026@trx
 DTSTART:20260925T100000
 DTEND:20270115T200000
@@ -99,6 +98,14 @@ DTSTART:20270123T140000
 DTEND:20270123T170000
 SUMMARY:Max Battle Day
 DESCRIPTION:https://leekduck.com/events/max-battle-day-january-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pogo-gone-fishing-2027@trx
+DTSTART:20270119T100000
+DTEND:20270125T200000
+SUMMARY:Gone Fishing
+DESCRIPTION:https://leekduck.com/events/gone-fishing-2027/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
