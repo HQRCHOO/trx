@@ -85,6 +85,15 @@ DESCRIPTION:https://leekduck.com/events/january-communityday2027/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:pogo-gigantamax-inteleon-max-battle-day-makeup@trx
+DTSTART:20270117T140000
+DTEND:20270117T170000
+SUMMARY:[Makeup] Gigantamax Inteleon Max Battle Day
+DESCRIPTION:https://leekduck.com/events/gigantamax-inteleon-max-battle-day
+ -makeup/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:pogo-max-battle-day-january-2027@trx
 DTSTART:20270123T140000
 DTEND:20270123T170000
