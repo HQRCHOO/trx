@@ -135,6 +135,15 @@ DESCRIPTION:https://leekduck.com/events/raid-day-february-2027/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:pogo-pokemon-go-tour-alola-kaohsiung-2027@trx
+DTSTART:20270219T010000Z
+DTEND:20270221T090000Z
+SUMMARY:Pokémon GO Tour: Alola - Kaohsiung 2027
+DESCRIPTION:https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-20
+ 27/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:pogo-season-25-daydream-destinations@trx
 DTSTART:20261201T100000
 DTEND:20270301T100000
