@@ -163,6 +163,15 @@ DESCRIPTION:https://leekduck.com/events/pokemon-go-tour-alola-los-angeles-
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:pogo-ultra-night-pokemon-go-tour-alola-los-angeles-2027@trx
+DTSTART:20270220T020000Z
+DTEND:20270222T040000Z
+SUMMARY:Ultra Night at Pokémon GO Tour: Alola - Los Angeles 2027
+DESCRIPTION:https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-
+ los-angeles-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:pogo-season-25-daydream-destinations@trx
 DTSTART:20261201T100000
 DTEND:20270301T100000
